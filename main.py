@@ -1,7 +1,7 @@
 import asyncio
 import os
 
-from aiogram import bot
+from aiogram import Bot
 from dotenv import load_dotenv
 
 from bot import dp
